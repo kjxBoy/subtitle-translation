@@ -1,0 +1,19 @@
+# 视频字幕工具依赖
+# 安装方法: pip3 install -r requirements.txt
+
+# 字幕提取 (Whisper)
+openai-whisper>=20231117
+
+# 字幕翻译 (阿里云百炼 DashScope)
+dashscope>=1.14.0
+
+# HTTP 请求（备用方案）
+requests>=2.31.0
+
+# 可选: 视频处理加速
+# ffmpeg-python>=0.2.0
+
+# 注意:
+# - FFmpeg 需要单独安装: brew install ffmpeg (macOS)
+# - 如果使用全局安装可以添加 --break-system-packages 参数
+# - dashscope SDK 是推荐的调用方式

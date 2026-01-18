@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,000
+Hello, welcome to the subtitle translation tool.
+
+2
+00:00:03,000 --> 00:00:06,000
+This tool uses AI to translate subtitles automatically.
+
+3
+00:00:06,000 --> 00:00:09,000
+It supports over 90 languages including English, Chinese, and Japanese.
+
+4
+00:00:09,000 --> 00:00:12,000
+You can translate individual files or process multiple files at once.
+
+5
+00:00:12,000 --> 00:00:15,000
+The translation is powered by Doubao AI for high quality results.

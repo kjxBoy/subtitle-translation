@@ -1,0 +1,25 @@
+# 翻译生成的字幕文件
+*_zh.srt
+*_en.srt
+*_ja.srt
+*_ko.srt
+*_fr.srt
+*_de.srt
+*_es.srt
+*_ru.srt
+*_bilingual.srt
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 环境变量
+.env
+.env.local
+
+# 临时文件
+*.log
+*.tmp
+.DS_Store

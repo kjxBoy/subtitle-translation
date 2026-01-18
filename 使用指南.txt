@@ -1,0 +1,56 @@
+🌍 字幕翻译工具 - 快速指南
+========================================
+
+📖 完整文档：README.md
+📝 代码示例：example_translate.py
+
+🚀 快速开始（3步）
+========================================
+
+1. 安装依赖
+   pip3 install -r requirements.txt
+
+2. 设置 API Key
+   export DASHSCOPE_API_KEY='sk-your-key'
+   获取: https://dashscope.console.aliyun.com/
+
+3. 开始翻译
+   python3 translate_subtitle_interactive.py
+   或: ./translate.sh
+   测试: ./quick_test.sh
+
+📚 查看完整文档
+========================================
+
+所有内容都在 README.md 中：
+- API Key 配置
+- 使用方法
+- 配置选项
+- 模型选择
+- 常见问题
+- 成本说明
+- 代码示例
+
+打开方式：
+在终端中: cat README.md
+在编辑器中: open README.md
+
+💡 推荐使用
+========================================
+
+交互式工具（最简单）：
+python3 translate_subtitle_interactive.py
+
+快捷脚本：
+./translate.sh
+
+快速测试：
+./quick_test.sh
+
+🆘 需要帮助？
+========================================
+
+查看 README.md 的"常见问题"部分
+或访问: https://dashscope.console.aliyun.com/
+
+祝你使用愉快！🚀
